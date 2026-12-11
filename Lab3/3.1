@@ -2,12 +2,12 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        int number = sc.nextInt();
-        if (number % 2 == 0) {
-            System.out.println("Even");
+        Scanner sc = new Scanner(System.in);  //รับข้อมูลจากผู้ใช้(แป้นพิมพ์)
+        int number = sc.nextInt();  //รับข้อมูลเป็น int
+        if (number % 2 == 0) { //ตรวจสอบว่าเป็นเลขคู่หรือไม่
+            System.out.println("Even");  //แสดงผลลัพธ์ว่าเป็นเลขคู่
         } else {
-            System.out.println("Odd");
+            System.out.println("Odd");  //แสดงผลลัพธ์ว่าเป็นเลขคี่
         }
     }
 }
