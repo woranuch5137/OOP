@@ -3,19 +3,14 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);  //รับข้อมูลจากผู้ใช้(แป้นพิมพ์)
-        //รับข้อมูลเป็น int
-        int a = sc.nextInt();  
-        int b = sc.nextInt();
-        int c = sc.nextInt();
-        //หาค่าต่ำสุด
-        int result = a;
-        if (b < result) {  //ตรวจสอบว่าค่าของ b น้อยกว่า result หรือไม่
-            result = b;  //ถ้าใช่ ให้ result = b
-        }
-        if (c < result) { //ตรวจสอบว่าค่าของ c น้อยกว่า result หรือไม่
-            result = c;  //ถ้าใช่ ให้ result = c
-        }
-        System.out.println("Min = " + result);  //แสดงผลลัพธ์
 
+        int n = sc.nextInt();  //รับข้อมูลเป็น int
+        boolean isPrime = n > 1;  //ตรวจสอบว่า n มากกว่า 1 หรือไม่
+        for (int i = 2; i < n; i++) { // วนลูปตรวจสอบตัวเลขตั้งแต่ 2 ถึง n-1
+            if (n % i == 0) { //ตรวจสอบว่า n หารด้วย i ลงตัวหรือไม่
+                isPrime = false; //ถ้า n หารด้วย i ลงตัว แสดงว่าไม่ใช่จำนวนเฉพาะ
+            }
+        }
+        System.out.println(isPrime ? "Prime" : "Not Prime"); //แสดงผลลัพธ์ว่าเป็นจำนวนเฉพาะหรือไม่
     }
 }
