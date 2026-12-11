@@ -2,20 +2,20 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-
-        int a = sc.nextInt();
+        Scanner sc = new Scanner(System.in);  //รับข้อมูลจากผู้ใช้(แป้นพิมพ์)
+        //รับข้อมูลเป็น int
+        int a = sc.nextInt();  
         int b = sc.nextInt();
         int c = sc.nextInt();
-
+        //หาค่าต่ำสุด
         int result = a;
-        if (b < result) {
-            result = b;
+        if (b < result) {  //ตรวจสอบว่าค่าของ b น้อยกว่า result หรือไม่
+            result = b;  //ถ้าใช่ ให้ result = b
         }
-        if (c < result) {
-            result = c;
+        if (c < result) { //ตรวจสอบว่าค่าของ c น้อยกว่า result หรือไม่
+            result = c;  //ถ้าใช่ ให้ result = c
         }
-        System.out.println("Min = " + result);
+        System.out.println("Min = " + result);  //แสดงผลลัพธ์
 
     }
 }
