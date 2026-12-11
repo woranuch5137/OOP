@@ -2,20 +2,20 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
+        Scanner sc = new Scanner(System.in); //รับข้อมูลจากผู้ใช้(แป้นพิมพ์)
 
-        int[] numbers = new int[5];
+        int[] numbers = new int[5];  //ประกาศตัวแปร array ขนาด 5
 
-        for (int i = 0; i < numbers.length; i++) {
-            numbers[i] = sc.nextInt();
+        for (int i = 0; i < numbers.length; i++) {  //วนลูปเพื่อรับค่าตัวเลขจากผู้ใช้
+            numbers[i] = sc.nextInt();  //รับข้อมูล
         }
-        int min = numbers[0];
+        int min = numbers[0];  //กำหนด min ให้เท่ากับค่าตัวเลขตัวแรกของ array
 
-        for (int i = 1; i < numbers.length; i++) {
-            if (numbers[i] < min) {
-                min = numbers[i];
+        for (int i = 1; i < numbers.length; i++) {  //วนลูปหาค่าตัวเลขที่น้อยที่สุด
+            if (numbers[i] < min) {  //ตรวจสอบว่าตัวเลขที่รับมาน้อยกว่า min หรือไม่
+                min = numbers[i];  //ถ้าน้อยกว่า min ให้กำหนด min เป็นค่าตัวเลขนั้น
             }
         }
-        System.out.println(min);
+        System.out.println(min);  //แสดงผลลัพธ์ค่าตัวเลขที่น้อยที่สุด
     }
 }
