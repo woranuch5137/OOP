@@ -2,16 +2,16 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
+        Scanner sc = new Scanner(System.in);  //รับข้อมูลจากผู้ใช้(แป้นพิมพ์) 
 
-        int[] numbers = new int[5];
+        int[] numbers = new int[5];  //สร้างอาเรย์ขนาด 5 เก็บตัวเลขจำนวนเต็ม
 
-        for (int i = 0; i < numbers.length; i++) {
-            numbers[i] = sc.nextInt();
+        for (int i = 0; i < numbers.length; i++) {  //วนลูปเพื่อรับค่าตัวเลขจำนวนเต็มจากผู้ใช้
+            numbers[i] = sc.nextInt();  //รับค่าตัวเลขจำนวนเต็มจากผู้ใช้และเก็บไว้ในอาเรย์
         }
-        for (int i = 0; i < numbers.length; i++) {
-            System.out.print(numbers[i]);
-            if (i < numbers.length - 1) System.out.print(" " );
+        for (int i = 0; i < numbers.length; i++) {  //วนลูปเพื่อแสดงค่าตัวเลขจำนวนเต็มที่เก็บไว้ในอาเรย์
+            System.out.print(numbers[i]);  //แสดงค่าตัวเลขจำนวนเต็มที่เก็บไว้ในอาเรย์
+            if (i < numbers.length - 1) System.out.print(" " );  //แสดงช่องว่างระหว่างตัวเลขจำนวนเต็ม
         }
     }
 }
