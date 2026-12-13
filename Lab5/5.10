@@ -1,0 +1,16 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {  //ฟังก์ชันหลักของโปรแกรม
+        Scanner sc = new Scanner(System.in);  //รับค่าจากผู้ใช้(แป้นพิมพ์)  
+        String text = sc.next();  //รับข้อความจากผู้ใช้ แล้วเก็บไว้ในตัวแปร text
+        int count = 0;  //สร้างตัวแปร count เริ่มต้นเป็น 0
+        for (int i = 0; i < text.length(); i++) { //ตรวจสอบตัวอักษรทีละตัว ตั้งเเต่ตัวแรกจนถึงตัวสุดท้าย
+            if (text.charAt(i) == 'a') {  //ตรวจสอบตำแหน่งที่ i เป็น a หรือไม่
+                count++;  //เจอ a ให้ count + 1
+            }
+        }
+        System.out.println(count);  //แสดงตัวอักษร a ที่พบทั้งหมด
+        sc.close();  //ปิด Scanner ดมื่อใช้งานเสร็จ
+    } 
+}
