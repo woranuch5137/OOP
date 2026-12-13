@@ -1,0 +1,16 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {  //ฟังก์ชันหลักของโปรแกรม
+        Scanner sc = new Scanner(System.in);  //รับค่าจากผู้ใช้(แป้นพิมพ์)
+        String a = sc.next();  //รับข้อความ แล้วเก้บไว้ในตัวแปร a
+        String b = sc.next();  //รับข้อความ แล้วเก็บไว้ในตัวแปร b
+
+        if (a.equals(b)) {  //ตรวจสอบข้อความ  a,b เหมือนกันหรือไม่ ใช้ equals()
+            System.out.println("SAME");  //ถ้่เหมือน แสดง SAME
+        } else { //ถ้าไม่เหมือน
+            System.out.println("DIFFERENT");  //แสดง Different
+        }
+        sc.close();  //ปิด Scanner เมื่อใช้งานเสร็จ
+    }
+}
