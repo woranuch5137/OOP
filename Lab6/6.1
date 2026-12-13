@@ -1,0 +1,15 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void sayHello() {     //ฟังก์ชันสำหรับพิมพ์ข้อความ "Hello, Java"
+        System.out.println("Hello, Java");  //พิมพ์ข้อความ "Hello, Java" ลงในหน้าจอ
+    }
+    public static void main(String[] args) {  //ฟังก์ชันหลักของโปรแกรม
+        Scanner sc = new Scanner(System.in);  //รับค่าจากผู้ใช้(แป้นพิมพ์)
+
+        int n = sc.nextInt();  //รับค่าจำนวนเต็มจากผู้ใช้และเก็บไว้ในตัวแปร n
+        for (int i = 0; i < n; i++) {  //ทำซ้ำ n ครั้ง
+            sayHello();  //เรียกใช้ฟังก์ชัน sayHello() เพื่อพิมพ์ข้อความ "Hello, Java"
+        }
+    }
+}
