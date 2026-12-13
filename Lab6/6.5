@@ -1,0 +1,23 @@
+import java.util.Scanner;
+
+public class Main {
+    public static int maxOfTwo(int a, int b) {  //สร้างฟังก์ชัน maxOfTwo รับตัวเลข 2 จำนวน และคืนค่าเป็นจำนวนเต็ม
+        if (a >= b) { //ตรวจสอบว่า a มากกว่าหรือเท่ากับ b หรือไม่
+            return a; //ถ้า a มากกว่าหรือเท่ากับ b ให้คืนค่า a
+        } else {    //ถ้า a น้อยกว่า b ให้คืนค่า b
+            return b; //คืนค่า b
+        }
+    }
+
+    public static void main(String[]args) {  //ฟังก์ชันหลักของโปรแกรม
+        Scanner sc = new Scanner(System.in);  //รับค่าจากผู้ใช้(แป้นพิมพ์)
+
+        int a = sc.nextInt(); //รับค่าจำนวนเต็มจากผู้ใช้ เก็บไว้ในตัวแปร a
+        int b = sc.nextInt(); //รับค่าจำนวนเต็มจากผู้ใช้ เก็บไว้ในตัวแปร b
+
+        int result = maxOfTwo(a, b);  //เรียกใช้ฟังก์ชัน maxOfTwo เพื่อหาค่าที่มากกว่า แล้วเก็บไว้ใน result
+        System.out.println(result);   //แสดงค่าที่มากที่สุดออกทางหน้าจอ
+
+        sc.close();  //ปิด Scanner เพื่อป้องกัน resource leak
+    }   
+}
